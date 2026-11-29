@@ -1,0 +1,6 @@
+{
+  "name": "HIMILO ROLEPLAY",
+  "description": "Real-time 3D OpenGL ES 3.0 open-world roleplay prototype set in a Mogadishu-inspired coastal city with third-person character movement, drivable SUV, 360-degree camera, real-time shadows, and adaptive graphics presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

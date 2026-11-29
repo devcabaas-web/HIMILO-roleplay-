@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">HIMILO ROLEPLAY</string>
+    <string name="zone_corniche">Lido Corniche • Mogadishu</string>
+    <string name="zone_plaza">Hamar Heritage Plaza</string>
+    <string name="zone_beach">Lido Beachfront</string>
+    <string name="zone_market">Benadir Market Quarter</string>
+    <string name="action_enter_vehicle">Enter SUV</string>
+    <string name="action_exit_vehicle">Exit SUV</string>
+    <string name="action_sprint">Sprint</string>
+    <string name="action_headlights">Lights</string>
+    <string name="action_reset_camera">Reset Cam</string>
+    <string name="action_settings">Graphics &amp; Controls</string>
+    <string name="graphics_title">Graphics Quality</string>
+    <string name="graphics_low">Low</string>
+    <string name="graphics_medium">Medium</string>
+    <string name="graphics_high">High</string>
+    <string name="controls_guide_title">Controls</string>
+    <string name="close">Resume Game</string>
+</resources>
